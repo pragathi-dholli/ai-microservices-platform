@@ -1,0 +1,48 @@
+spring:
+  application:
+    name: api-gateway
+  ai:
+    azure:
+      openai:
+        api-key: ${AZURE_OPENAI_API_KEY}
+        endpoint: ${AZURE_OPENAI_ENDPOINT}
+        chat:
+          options:
+            deployment-name: ${AZURE_OPENAI_DEPLOYMENT:gpt-4}
+            temperature: 0.7
+            max-tokens: 1000
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:base64encodedSecretKeyMustBeAtLeast256BitsForHS256AlgorithmToWork==}
+    expiration-ms: 86400000  # 24 hours
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: when-authorized
+
+logging:
+  level:
+    com.pragathi: DEBUG
+    org.springframework.security: INFO
+    org.springframework.ai: DEBUG
+
+---
+spring:
+  config:
+    activate:
+      on-profile: docker
+
+  ai:
+    azure:
+      openai:
+        api-key: ${AZURE_OPENAI_API_KEY}
+        endpoint: ${AZURE_OPENAI_ENDPOINT}

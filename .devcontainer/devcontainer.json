@@ -1,0 +1,15 @@
+{
+  "name": "Java 21 - Spring Boot Dev",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vmware.vscode-spring-boot",
+        "vscjava.vscode-java-pack",
+        "vscjava.vscode-spring-initializr"
+      ]
+    }
+  },
+  "forwardPorts": [8080, 8081, 8082, 9092],
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y maven && mvn --version && java --version"
+}

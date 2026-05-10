@@ -1,0 +1,33 @@
+spring:
+  kafka:
+    bootstrap-servers: localhost:9999
+    consumer:
+      group-id: notification-service-test
+      auto-offset-reset: earliest
+
+  mail:
+    host: localhost
+    port: 3025        # in-memory mail server (GreenMail) port used in tests
+    username: test
+    password: test
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+  # Disable real Kafka consumer auto-configuration; tests use @EmbeddedKafka
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.kafka.KafkaAutoConfiguration
+
+app:
+  mail:
+    from: test@ai-platform.com
+
+logging:
+  level:
+    com.pragathi.notification: DEBUG
+    org.springframework.kafka: WARN
+    org.springframework.mail: DEBUG

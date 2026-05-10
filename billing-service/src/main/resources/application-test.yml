@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    # Overridden by @DynamicPropertySource in Testcontainers tests
+    url: jdbc:postgresql://localhost:5432/billingdb_test
+    username: billing
+    password: billing123
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  flyway:
+    enabled: true
+    schemas: billing
+
+  # Disable Kafka auto-configuration in test slice;
+  # individual tests that need Kafka use @EmbeddedKafka
+  kafka:
+    bootstrap-servers: localhost:9999
+
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.kafka.KafkaAutoConfiguration
+
+app:
+  scheduler:
+    overdue-check-cron: "-"   # disabled in tests
+
+logging:
+  level:
+    com.pragathi.billing: DEBUG
+    org.springframework.kafka: WARN
+    org.flywaydb: INFO

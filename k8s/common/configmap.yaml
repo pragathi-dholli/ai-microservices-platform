@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ai-platform-config
+  namespace: ai-platform
+data:
+  # ── API Gateway ──────────────────────────────────────────────────────────
+  SPRING_PROFILES_ACTIVE: "docker"
+  AZURE_OPENAI_DEPLOYMENT: "gpt-4"
+
+  # ── Billing Service ──────────────────────────────────────────────────────
+  DB_HOST: "postgres-service"
+  DB_PORT: "5432"
+  DB_NAME: "billingdb"
+  DB_USER: "billing"
+
+  # ── Kafka (shared) ───────────────────────────────────────────────────────
+  KAFKA_BOOTSTRAP_SERVERS: "kafka-service:9092"
+  BILLING_EVENTS_TOPIC: "billing.events"
+
+  # ── Mail (notification-service) ─────────────────────────────────────────
+  MAIL_HOST: "smtp.sendgrid.net"
+  MAIL_PORT: "587"
+  MAIL_FROM: "noreply@ai-platform.com"
+
+  # ── Scheduler ────────────────────────────────────────────────────────────
+  # Override the overdue-check cron in production without rebuilding the image
+  OVERDUE_CHECK_CRON: "0 0 6 * * *"
