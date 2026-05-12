@@ -1,0 +1,3 @@
+/workspaces/ai-microservices-platform/api-gateway/src/test/java/com/pragathi/gateway/AiControllerTest.java
+/workspaces/ai-microservices-platform/api-gateway/src/test/java/com/pragathi/gateway/AuthControllerTest.java
+/workspaces/ai-microservices-platform/api-gateway/src/test/java/com/pragathi/gateway/AzureOpenAiServiceTest.java

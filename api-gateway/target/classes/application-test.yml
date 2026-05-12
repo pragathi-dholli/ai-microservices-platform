@@ -1,0 +1,28 @@
+spring:
+  ai:
+    azure:
+      openai:
+        # Stubbed for tests — real calls are mocked via @MockBean
+        api-key: test-api-key-not-real
+        endpoint: https://test.openai.azure.com
+        chat:
+          options:
+            deployment-name: gpt-4-test
+            temperature: 0.0
+            max-tokens: 100
+
+app:
+  jwt:
+    secret: dGVzdFNlY3JldEtleVdoaWNoSXNBdExlYXN0MjU2Qml0c0xvbmcK
+    expiration-ms: 3600000   # 1 hour — short for tests
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+logging:
+  level:
+    com.pragathi: DEBUG
+    org.springframework.security: DEBUG

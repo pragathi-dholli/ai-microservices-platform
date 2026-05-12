@@ -51,7 +51,7 @@ public class AzureOpenAiService {
         String responseContent = chatModel.call(prompt)
                 .getResult()
                 .getOutput()
-                .getContent();
+                .getText();
 
         log.debug("AI response generated successfully, length={}", responseContent.length());
 

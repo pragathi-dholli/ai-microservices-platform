@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New Invoice Raised</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+    .wrapper { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+    .header { background: #1a73e8; color: #fff; padding: 28px 32px; }
+    .header h1 { margin: 0; font-size: 22px; }
+    .body { padding: 32px; color: #333; line-height: 1.6; }
+    .detail-box { background: #f8f9fa; border-left: 4px solid #1a73e8; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
+    .detail-box p { margin: 6px 0; font-size: 15px; }
+    .detail-box .label { color: #666; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; }
+    .detail-box .value { font-weight: bold; font-size: 17px; color: #111; }
+    .cta { text-align: center; margin: 32px 0; }
+    .cta a { background: #1a73e8; color: #fff; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-size: 15px; font-weight: bold; }
+    .footer { background: #f8f9fa; padding: 20px 32px; font-size: 12px; color: #999; text-align: center; border-top: 1px solid #eee; }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <h1>Invoice Raised</h1>
+  </div>
+  <div class="body">
+    <p>Dear Customer,</p>
+    <p>A new invoice has been raised on your account. Please review the details below and arrange payment before the due date.</p>
+
+    <div class="detail-box">
+      <p><span class="label">Invoice Number</span><br/>
+         <span class="value" th:text="${invoiceNumber}">INV-2026-01001</span></p>
+      <p><span class="label">Amount Due</span><br/>
+         <span class="value" th:text="${currency + ' ' + amount}">GBP 149.99</span></p>
+      <p><span class="label">Due Date</span><br/>
+         <span class="value" th:text="${dueDate}">01 June 2026</span></p>
+    </div>
+
+    <p>If you have any questions about this invoice, please contact our billing team.</p>
+
+    <div class="cta">
+      <a href="#" th:href="${portalUrl}">View Invoice in Portal</a>
+    </div>
+
+    <p>Kind regards,<br/><strong>The Billing Team</strong></p>
+  </div>
+  <div class="footer">
+    &copy; 2026 AI-Powered Microservices Platform &bull; This is an automated message — please do not reply directly.
+  </div>
+</div>
+</body>
+</html>

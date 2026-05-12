@@ -1,0 +1,6 @@
+/workspaces/ai-microservices-platform/notification-service/src/main/java/com/pragathi/notification/NotificationServiceApplication.java
+/workspaces/ai-microservices-platform/notification-service/src/main/java/com/pragathi/notification/config/KafkaConsumerConfig.java
+/workspaces/ai-microservices-platform/notification-service/src/main/java/com/pragathi/notification/consumer/BillingEventConsumer.java
+/workspaces/ai-microservices-platform/notification-service/src/main/java/com/pragathi/notification/controller/HealthController.java
+/workspaces/ai-microservices-platform/notification-service/src/main/java/com/pragathi/notification/dto/NotificationRecord.java
+/workspaces/ai-microservices-platform/notification-service/src/main/java/com/pragathi/notification/service/EmailNotificationService.java

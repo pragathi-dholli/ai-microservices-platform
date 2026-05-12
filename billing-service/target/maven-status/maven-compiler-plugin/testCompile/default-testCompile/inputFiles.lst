@@ -1,0 +1,3 @@
+/workspaces/ai-microservices-platform/billing-service/src/test/java/com/pragathi/billing/BillingEventProducerTest.java
+/workspaces/ai-microservices-platform/billing-service/src/test/java/com/pragathi/billing/InvoiceControllerTest.java
+/workspaces/ai-microservices-platform/billing-service/src/test/java/com/pragathi/billing/InvoiceServiceIntegrationTest.java

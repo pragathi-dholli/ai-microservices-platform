@@ -1,0 +1,15 @@
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/ApiGatewayApplication.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/config/ActuatorConfig.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/config/OpenApiConfig.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/config/SecurityConfig.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/config/UserDetailsConfig.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/controller/AiController.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/controller/AuthController.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/dto/AiRequest.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/dto/AiResponse.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/dto/AuthRequest.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/dto/AuthResponse.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/exception/GlobalExceptionHandler.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/security/JwtAuthenticationFilter.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/security/JwtTokenProvider.java
+/workspaces/ai-microservices-platform/api-gateway/src/main/java/com/pragathi/gateway/service/AzureOpenAiService.java

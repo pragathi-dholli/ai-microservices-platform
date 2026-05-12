@@ -1,0 +1,15 @@
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/BillingServiceApplication.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/config/GlobalExceptionHandler.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/config/KafkaConfig.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/config/SchedulerConfig.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/controller/InvoiceController.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/domain/Invoice.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/dto/CreateInvoiceRequest.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/dto/InvoiceDto.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/event/BillingEvent.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/event/BillingEventProducer.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/exception/InvoiceNotFoundException.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/repository/InvoiceRepository.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/service/InvoiceNumberGenerator.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/service/InvoiceService.java
+/workspaces/ai-microservices-platform/billing-service/src/main/java/com/pragathi/billing/service/OverdueInvoiceScheduler.java
